@@ -1,2 +1,3 @@
-# hyper-analytics-dashboard-tzik
-Automated issue comment bot repository
+# Hyper Analytics Dashboard Tzik
+
+Automated issue comment bot repository.
